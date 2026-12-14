@@ -1,0 +1,10 @@
+services:
+  fitness-tracker:
+    build: .
+    image: fitness-tracker:latest
+    container_name: fitness-tracker
+    restart: unless-stopped
+    ports:
+      - "5010:3000"
+    volumes:
+      - /data/fitness-tracker/DailyLogs:/app/DailyLogs

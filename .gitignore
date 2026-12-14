@@ -12,3 +12,22 @@ dist-ssr
 *.sln
 *.sw?
 
+.env
+.env.*
+!.env.example
+secrets/
+*.pem
+*.key
+*.bak-*
+*.bak
+backups/
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+__pycache__/
+*.pyc
+node_modules/
+*.log
+logs/
+DailyLogs/
